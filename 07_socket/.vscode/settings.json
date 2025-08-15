@@ -1,0 +1,10 @@
+{
+    "files.associations": {
+        "unistd.h": "c",
+        "rtnetlink.h": "c",
+        "ip.h": "c",
+        "typeinfo": "c"
+    }
+
+    
+}
